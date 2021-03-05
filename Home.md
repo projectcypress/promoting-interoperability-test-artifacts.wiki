@@ -1,4 +1,4 @@
-![Workflow](exports/who_data/WHO_AUDIT_L2.png)
+![Workflow](https://github.com/projectcypress/promoting-interoperability-test-artifacts/blob/867ceae3e7604fd3a457bd1fad702c5ce0ce1f39/exports/who_data/WHO_AUDIT_L2.png)
 --------------------------------------------------------------------------------------------------------------------------------------------
 # STEP 1: Consider Alcohol Pre-Screen
 
